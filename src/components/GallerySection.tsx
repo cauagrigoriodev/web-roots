@@ -6,9 +6,9 @@ import gallery5 from "@/assets/gallery-5.jpg";
 import gallery6 from "@/assets/gallery-6.jpg";
 
 const images = [
-  { src: gallery1, alt: "Guitarrista no palco" },
-  { src: gallery2, alt: "Público no show" },
-  { src: gallery3, alt: "Evento na comunidade" },
+  { src: gallery1, alt: "Banner Reggae no Cristo — Onde o Som Vira Raiz" },
+  { src: gallery2, alt: "DJ na pickup Pioneer no evento" },
+  { src: gallery3, alt: "Voluntários fazendo coleta seletiva no evento" },
   { src: gallery4, alt: "Músico ao pôr do sol" },
   { src: gallery5, alt: "Sound system" },
   { src: gallery6, alt: "O grupo reunido" },
