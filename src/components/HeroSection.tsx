@@ -5,7 +5,7 @@ const HeroSection = () => {
     <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       <img
         src={heroBg}
-        alt="Show de reggae ao vivo"
+        alt="Show de reggae ao vivo no Anfiteatro do Alto do Cristo"
         className="absolute inset-0 w-full h-full object-cover"
         width={1920}
         height={1080}
@@ -15,18 +15,18 @@ const HeroSection = () => {
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <div className="mb-6 animate-fade-in-up">
           <span className="inline-block px-4 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-primary border border-primary/30">
-            Alto do Cristo • Sobral - CE
+            Anfiteatro do Alto do Cristo • Sobral - CE
           </span>
         </div>
         
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-black font-heading mb-6 animate-fade-in-up text-foreground leading-tight">
-          Raízes do
-          <span className="block text-gradient-reggae">Reggae</span>
+          Reggae no
+          <span className="block text-gradient-reggae">Cristo</span>
         </h1>
         
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-          Cultura, resistência e música que pulsa nas ruas do Alto do Cristo. 
-          Conheça o som que transforma a comunidade.
+          Música, cultura e resistência no coração do Alto do Cristo. 
+          Um evento que já faz parte do calendário cultural alternativo de Sobral.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
@@ -34,13 +34,13 @@ const HeroSection = () => {
             href="#agenda"
             className="px-8 py-4 rounded-lg font-semibold font-heading bg-primary text-primary-foreground hover:opacity-90 transition-opacity animate-pulse-glow"
           >
-            Próximos Shows
+            Próxima Edição
           </a>
           <a
             href="#sobre"
             className="px-8 py-4 rounded-lg font-semibold font-heading border border-foreground/20 text-foreground hover:bg-foreground/10 transition-colors"
           >
-            Nossa História
+            Conheça o Evento
           </a>
         </div>
       </div>

@@ -9,7 +9,7 @@ const AboutSection = () => {
             <div className="absolute -inset-1 bg-gradient-reggae rounded-lg opacity-20 blur-xl" />
             <img
               src={gallery6}
-              alt="O grupo Raízes do Reggae"
+              alt="Reggae no Cristo - evento no Anfiteatro do Alto do Cristo"
               className="relative rounded-lg w-full aspect-square object-cover"
               loading="lazy"
               width={800}
@@ -18,32 +18,35 @@ const AboutSection = () => {
           </div>
           
           <div>
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">Nossa História</span>
+            <span className="text-primary font-semibold text-sm uppercase tracking-wider">Sobre o Evento</span>
             <h2 className="text-3xl md:text-5xl font-heading font-black mt-2 mb-6 text-foreground">
-              Nascidos no
-              <span className="text-gradient-reggae"> Alto do Cristo</span>
+              Reggae no
+              <span className="text-gradient-reggae"> Cristo</span>
             </h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                O grupo <strong className="text-foreground">Raízes do Reggae</strong> surgiu nas ruas do bairro Alto do Cristo, 
-                em Sobral, Ceará, como expressão cultural e artística da juventude periférica.
+                O <strong className="text-foreground">Reggae no Cristo</strong> é um evento cultural que já faz parte 
+                do calendário alternativo de Sobral. Realizado no Anfiteatro do Alto do Cristo, 
+                reúne amantes do reggae e admiradores da boa música em uma celebração de 
+                resistência cultural e artística.
               </p>
               <p>
-                Inspirados pela tradição do reggae roots e pela realidade da comunidade, 
-                o grupo utiliza a música como ferramenta de transformação social, levando 
-                mensagens de paz, resistência e consciência para os palcos de Sobral e região.
+                Com produção assinada pelo coletivo <strong className="text-foreground">Produção de Perifa</strong>, 
+                o evento mistura música, cultura e descontração em um dos cenários mais simbólicos 
+                da cidade, trazendo DJs, bandas e sound systems que representam a força da 
+                cena reggae sobralense.
               </p>
               <p>
-                Com raízes fincadas na cultura popular nordestina e na vibração jamaicana, 
-                o grupo representa a força da periferia e a potência da arte como agente de mudança.
+                O evento celebra a potência da periferia e transforma o Alto do Cristo em um 
+                ponto de encontro para quem acredita na música como ferramenta de união e transformação social.
               </p>
             </div>
             
             <div className="grid grid-cols-3 gap-6 mt-10">
               {[
-                { number: "5+", label: "Anos de estrada" },
-                { number: "50+", label: "Shows realizados" },
-                { number: "10k+", label: "Seguidores" },
+                { number: "5+", label: "Edições realizadas" },
+                { number: "6+", label: "Atrações por edição" },
+                { number: "∞", label: "Vibrações positivas" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <div className="text-2xl md:text-3xl font-heading font-black text-primary">{stat.number}</div>
