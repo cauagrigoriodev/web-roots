@@ -36,9 +36,6 @@ const FooterSection = () => {
         <p className="text-xs text-muted-foreground mt-1">
           Produção: Produção de Perifa
         </p>
-        <p className="text-xs text-muted-foreground mt-2">
-          Projeto de extensão • Análise e Desenvolvimento de Sistemas — Anhanguera
-        </p>
       </div>
     </footer>
   );
