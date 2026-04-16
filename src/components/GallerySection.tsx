@@ -9,8 +9,8 @@ const images = [
   { src: gallery1, alt: "Banner Reggae no Cristo — Onde o Som Vira Raiz" },
   { src: gallery2, alt: "DJ na pickup Pioneer no evento" },
   { src: gallery3, alt: "Voluntários fazendo coleta seletiva no evento" },
-  { src: gallery4, alt: "Músico ao pôr do sol" },
-  { src: gallery5, alt: "Sound system" },
+  { src: gallery4, alt: "Bingo reggae no evento" },
+  { src: gallery5, alt: "Bar e drinks no evento" },
   { src: gallery6, alt: "O grupo reunido" },
 ];
 
