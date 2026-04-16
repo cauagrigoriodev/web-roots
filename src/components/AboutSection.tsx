@@ -1,4 +1,3 @@
-import gallery6 from "@/assets/gallery-6.jpg";
 import logoReggae from "@/assets/logo-reggae.png";
 
 const AboutSection = () => {
@@ -6,24 +5,13 @@ const AboutSection = () => {
     <section id="sobre" className="py-20 md:py-32">
       <div className="container">
         <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <div className="relative flex flex-col items-center gap-8">
+          <div className="flex items-center justify-center">
             <img
               src={logoReggae}
               alt="Logo Reggae no Cristo"
-              className="w-48 md:w-64 drop-shadow-2xl"
+              className="w-64 md:w-80 lg:w-96 drop-shadow-2xl"
               loading="lazy"
             />
-            <div className="relative w-full">
-              <div className="absolute -inset-1 bg-gradient-reggae rounded-lg opacity-20 blur-xl" />
-              <img
-                src={gallery6}
-                alt="Reggae no Cristo - evento no Anfiteatro do Alto do Cristo"
-                className="relative rounded-lg w-full aspect-square object-cover"
-                loading="lazy"
-                width={800}
-                height={800}
-              />
-            </div>
           </div>
           
           <div>
