@@ -3,7 +3,6 @@ import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
 import gallery4 from "@/assets/gallery-4.jpg";
 import gallery5 from "@/assets/gallery-5.jpg";
-import gallery6 from "@/assets/gallery-6.jpg";
 
 const images = [
   { src: gallery1, alt: "Banner Reggae no Cristo — Onde o Som Vira Raiz" },
@@ -11,7 +10,6 @@ const images = [
   { src: gallery3, alt: "Voluntários fazendo coleta seletiva no evento" },
   { src: gallery4, alt: "Bingo reggae no evento" },
   { src: gallery5, alt: "Bar e drinks no evento" },
-  { src: gallery6, alt: "O grupo reunido" },
 ];
 
 const GallerySection = () => {
@@ -30,7 +28,7 @@ const GallerySection = () => {
             <div
               key={i}
               className={`group relative overflow-hidden rounded-lg ${
-                i === 0 || i === 5 ? "row-span-2" : ""
+                i === 0 ? "row-span-2" : ""
               }`}
             >
               <img

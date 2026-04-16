@@ -1,39 +1,38 @@
 const events = [
   {
     time: "16h20 – 17h20",
-    title: "DJ Werivelton",
+    title: "DJ Sena",
     type: "DJ Set",
-    instagram: "@weriveltonc",
+    instagram: "@_oasena_",
+    color: "🟢",
   },
   {
-    time: "17h20 – 18h",
-    title: "Banda Toque Primitivo",
-    type: "Banda",
-    instagram: "@toqueprimitivosobral",
-  },
-  {
-    time: "18h – 19h",
-    title: "Quebrada Roots Sound System",
+    time: "17h20 – 18h20",
+    title: "Dark Sound",
     type: "Sound System",
-    instagram: "@mary_jheni01 & @renandiasenoites",
+    instagram: "@darksound.music",
+    color: "🟡",
   },
   {
-    time: "19h – 20h",
-    title: "Bingão do Reggae",
-    type: "Interação",
-    instagram: null,
+    time: "19h20 – 20h20",
+    title: "Sucegado Roots",
+    type: "Roots",
+    instagram: "@sucegadoroots",
+    color: "🔴",
   },
   {
-    time: "20h – 21h",
-    title: "Reggae de Quina",
-    type: "Atração",
-    instagram: "@reggaedequina",
+    time: "20h20 – 21h20",
+    title: "Yagun",
+    type: "Psy Vision",
+    instagram: "@yagun_psyvision",
+    color: "🟢",
   },
   {
-    time: "21h – 22h",
-    title: "DJ Gordinho Roots",
-    type: "DJ Set",
-    instagram: "@djgordinhoroots",
+    time: "21h20 – 22h20",
+    title: "Balaio da Preta",
+    type: "Banda",
+    instagram: "@bandabalaiodapreta",
+    color: "🟡",
   },
 ];
 
@@ -44,13 +43,16 @@ const EventsSection = () => {
         <div className="text-center mb-16">
           <span className="text-primary font-semibold text-sm uppercase tracking-wider">Programação</span>
           <h2 className="text-3xl md:text-5xl font-heading font-black mt-2 text-foreground">
-            <span className="text-gradient-reggae">5ª Edição</span>
+            <span className="text-gradient-reggae">6ª Edição</span>
           </h2>
           <div className="mt-4 text-muted-foreground">
-            <p className="text-lg font-semibold text-foreground">06 de Setembro (Sábado)</p>
+            <p className="text-lg font-semibold text-foreground">🗓️ Sábado, 18 de Abril</p>
             <p>📍 Anfiteatro do Alto do Cristo — Sobral, CE</p>
             <p>⏰ A partir das 16h20</p>
           </div>
+          <p className="mt-4 text-sm text-primary italic">
+            🌿 Som, vibração, encontro e muita pedrada sonora do começo ao fim!
+          </p>
         </div>
 
         <div className="space-y-4">
