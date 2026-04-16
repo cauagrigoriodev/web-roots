@@ -39,7 +39,9 @@ const GallerySection = () => {
                 loading="lazy"
                 width={800}
                 height={800}
-                className="w-full h-full object-cover aspect-square group-hover:scale-110 transition-transform duration-500"
+                className={`w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 ${
+                  i === 0 ? "aspect-auto object-contain bg-black/50 p-2" : "aspect-square object-cover"
+                }`}
               />
               <div className="absolute inset-0 bg-background/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <span className="text-foreground font-heading font-semibold text-sm">{img.alt}</span>
