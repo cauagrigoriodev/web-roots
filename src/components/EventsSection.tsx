@@ -1,3 +1,5 @@
+import { Instagram } from "lucide-react";
+
 const events = [
   {
     time: "16h20 – 17h20",
@@ -73,9 +75,16 @@ const EventsSection = () => {
                   {event.title}
                 </h3>
                 {event.instagram && (
-                  <p className="text-sm text-muted-foreground mt-1">
-                    📱 {event.instagram}
-                  </p>
+                  <a
+                    href={`https://instagram.com/${event.instagram.replace("@", "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Abrir Instagram de ${event.title}`}
+                    className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors mt-1"
+                  >
+                    <Instagram className="h-3.5 w-3.5" />
+                    <span>{event.instagram}</span>
+                  </a>
                 )}
               </div>
             </div>
