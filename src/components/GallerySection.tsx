@@ -1,3 +1,6 @@
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 import gallery1 from "@/assets/gallery-1.jpg";
 import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
@@ -46,6 +49,15 @@ const GallerySection = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <Button asChild size="lg" className="bg-gradient-to-r from-primary to-accent hover:opacity-90">
+            <Link to="/galeria">
+              Veja mais
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
         </div>
       </div>
     </section>
