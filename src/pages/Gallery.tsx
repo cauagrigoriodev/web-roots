@@ -8,7 +8,6 @@ import gallery2 from "@/assets/gallery-2.jpg";
 import gallery3 from "@/assets/gallery-3.jpg";
 import gallery4 from "@/assets/gallery-4.jpg";
 import gallery5 from "@/assets/gallery-5.jpg";
-import gallery6 from "@/assets/gallery-6.jpg";
 
 const images = [
   {
@@ -45,13 +44,6 @@ const images = [
     title: "Bar Roots",
     caption:
       "Drinks gelados, atendimento atencioso e aquele clima de encontro entre amigos no bar do evento.",
-  },
-  {
-    src: gallery6,
-    alt: "Momentos do Reggae no Cristo",
-    title: "Vibração Coletiva",
-    caption:
-      "Encontro, dança e energia roots — registros que mostram por que o Reggae no Cristo é tão especial.",
   },
 ];
 
