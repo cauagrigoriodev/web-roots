@@ -5,6 +5,11 @@ const links = [
   { label: "Sobre", href: "#sobre" },
   { label: "Galeria", href: "#galeria" },
   { label: "Programação", href: "#agenda" },
+  {
+    label: "Vibe Reggae",
+    href: "https://open.spotify.com/playlist/3fOv088EHdfr3TJMSIG3RZ?si=8183102d96b449ba",
+    external: true,
+  },
   { label: "Contato", href: "#contato" },
 ];
 
@@ -22,7 +27,15 @@ const Navbar = () => {
         <ul className="hidden md:flex gap-8">
           {links.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">
+              <a
+                href={l.href}
+                {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className={`text-sm font-medium transition-colors ${
+                  l.external
+                    ? "text-primary hover:text-primary/80 font-semibold"
+                    : "text-muted-foreground hover:text-primary"
+                }`}
+              >
                 {l.label}
               </a>
             </li>
@@ -49,8 +62,13 @@ const Navbar = () => {
               <li key={l.href}>
                 <a
                   href={l.href}
+                  {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   onClick={() => setOpen(false)}
-                  className="block px-6 py-3 text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
+                  className={`block px-6 py-3 text-sm font-medium transition-colors ${
+                    l.external
+                      ? "text-primary hover:text-primary/80 font-semibold"
+                      : "text-muted-foreground hover:text-primary"
+                  }`}
                 >
                   {l.label}
                 </a>
