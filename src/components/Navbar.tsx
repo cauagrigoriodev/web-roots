@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { FaSpotify } from "react-icons/fa";
 
 const links = [
   { label: "Início", href: "#inicio" },
@@ -30,12 +31,13 @@ const Navbar = () => {
               <a
                 href={l.href}
                 {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className={`text-sm font-medium transition-colors ${
+                className={`inline-flex items-center gap-1.5 text-sm font-medium transition-colors ${
                   l.external
                     ? "text-primary hover:text-primary/80 font-semibold"
                     : "text-muted-foreground hover:text-primary"
                 }`}
               >
+                {l.external && <FaSpotify className="w-4 h-4" aria-hidden="true" />}
                 {l.label}
               </a>
             </li>
@@ -64,12 +66,13 @@ const Navbar = () => {
                   href={l.href}
                   {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   onClick={() => setOpen(false)}
-                  className={`block px-6 py-3 text-sm font-medium transition-colors ${
+                  className={`flex items-center gap-2 px-6 py-3 text-sm font-medium transition-colors ${
                     l.external
                       ? "text-primary hover:text-primary/80 font-semibold"
                       : "text-muted-foreground hover:text-primary"
                   }`}
                 >
+                  {l.external && <FaSpotify className="w-4 h-4" aria-hidden="true" />}
                   {l.label}
                 </a>
               </li>
