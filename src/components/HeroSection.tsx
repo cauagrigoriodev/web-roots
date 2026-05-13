@@ -15,7 +15,7 @@ const HeroSection = () => {
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <div className="mb-6 animate-fade-in-up">
           <span className="inline-block px-4 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-primary border border-primary/30">
-            1ª Edição • Sexta, 1º de Maio • Anfiteatro do Alto do Cristo
+            Edição Especial Dia do Trabalhador • Anfiteatro do Alto do Cristo
           </span>
         </div>
         
