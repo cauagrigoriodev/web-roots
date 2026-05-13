@@ -2,38 +2,38 @@ import { Instagram } from "lucide-react";
 
 const events = [
   {
-    time: "16h20 – 17h20",
-    title: "DJ Sena",
+    time: "16h20",
+    title: "DJ Werivelton",
     type: "DJ Set",
-    instagram: "@_oasena_",
+    instagram: null,
     color: "🟢",
   },
   {
-    time: "17h20 – 18h20",
-    title: "Dark Sound",
-    type: "Sound System",
-    instagram: "@darksound.music",
+    time: "17h20",
+    title: "DJ Kah Vieira",
+    type: "DJ Set",
+    instagram: null,
     color: "🟡",
   },
   {
-    time: "19h20 – 20h20",
-    title: "Sucegado Roots",
-    type: "Roots",
-    instagram: "@sucegadoroots",
+    time: "19h20",
+    title: "DJ Gerardo Aragão",
+    type: "DJ Set",
+    instagram: "@aragorndj",
     color: "🔴",
   },
   {
-    time: "20h20 – 21h20",
-    title: "Yagun",
-    type: "Psy Vision",
-    instagram: "@yagun_psyvision",
+    time: "20h20",
+    title: "DJ Gordinho Roots",
+    type: "DJ Set",
+    instagram: "@djgroot.oficial",
     color: "🟢",
   },
   {
-    time: "21h20 – 22h20",
-    title: "Balaio da Preta",
-    type: "Banda",
-    instagram: "@bandabalaiodapreta",
+    time: "21h20",
+    title: "Quebrada Roots Sound System",
+    type: "Sound System",
+    instagram: null,
     color: "🟡",
   },
 ];
@@ -45,15 +45,15 @@ const EventsSection = () => {
         <div className="text-center mb-16">
           <span className="text-primary font-semibold text-sm uppercase tracking-wider">Programação</span>
           <h2 className="text-3xl md:text-5xl font-heading font-black mt-2 text-foreground">
-            <span className="text-gradient-reggae">6ª Edição</span>
+            <span className="text-gradient-reggae">1ª Edição</span>
           </h2>
           <div className="mt-4 text-muted-foreground">
-            <p className="text-lg font-semibold text-foreground">🗓️ Sábado, 18 de Abril</p>
+            <p className="text-lg font-semibold text-foreground">🗓️ Sexta-feira, 1º de Maio (Dia do Trabalhador)</p>
             <p>📍 Anfiteatro do Alto do Cristo — Sobral, CE</p>
             <p>⏰ A partir das 16h20</p>
           </div>
           <p className="mt-4 text-sm text-primary italic">
-            🌿 Som, vibração, encontro e muita pedrada sonora do começo ao fim!
+            ✊🏾 Reggae, resistência e celebração no ALTO DO CRISTO!
           </p>
         </div>
 

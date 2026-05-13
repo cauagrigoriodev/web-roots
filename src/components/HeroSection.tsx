@@ -15,7 +15,7 @@ const HeroSection = () => {
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <div className="mb-6 animate-fade-in-up">
           <span className="inline-block px-4 py-1.5 rounded-full text-sm font-medium bg-primary/20 text-primary border border-primary/30">
-            Anfiteatro do Alto do Cristo • Sobral - CE
+            1ª Edição • Sexta, 1º de Maio • Anfiteatro do Alto do Cristo
           </span>
         </div>
         
@@ -25,8 +25,8 @@ const HeroSection = () => {
         </h1>
         
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-          Música, cultura e resistência no coração do Alto do Cristo. 
-          Um evento que já faz parte do calendário cultural alternativo de Sobral.
+          ✊🏾 Reggae, resistência e celebração no coração do Alto do Cristo. 
+          Chegue cedo, traga sua vibe e suba o Cristo com a gente!
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
