@@ -45,7 +45,7 @@ const EventsSection = () => {
         <div className="text-center mb-16">
           <span className="text-primary font-semibold text-sm uppercase tracking-wider">Programação</span>
           <h2 className="text-3xl md:text-5xl font-heading font-black mt-2 text-foreground">
-            <span className="text-gradient-reggae">1ª Edição</span>
+            <span className="text-gradient-reggae">Edição Especial Dia do Trabalhador</span>
           </h2>
           <div className="mt-4 text-muted-foreground">
             <p className="text-lg font-semibold text-foreground">🗓️ Sexta-feira, 1º de Maio (Dia do Trabalhador)</p>
