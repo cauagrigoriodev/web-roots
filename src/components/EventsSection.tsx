@@ -5,14 +5,14 @@ const events = [
     time: "16h20",
     title: "DJ Werivelton",
     type: "DJ Set",
-    instagram: null,
+    instagram: "@weriveltonc",
     color: "🟢",
   },
   {
     time: "17h20",
     title: "DJ Kah Vieira",
     type: "DJ Set",
-    instagram: null,
+    instagram: "@kaiovieiradj",
     color: "🟡",
   },
   {
@@ -33,7 +33,7 @@ const events = [
     time: "21h20",
     title: "Quebrada Roots Sound System",
     type: "Sound System",
-    instagram: null,
+    instagram: "@quebradarootssounds",
     color: "🟡",
   },
 ];
